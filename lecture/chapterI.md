@@ -26,7 +26,7 @@ h &= h_p + 2 \quad [\text{m}]
 \begin{aligned}
 &\mathbf{z_e\ \text{determination}} \\
 (h \le b) &\Rightarrow (z_e = h) &&[\mathrm{m}] \\
-(b \le h \le 2b) &\Rightarrow (z_{e1} = b) \land (z_{e2} = h) &&[\mathrm{m}]
+(b \le h \le 2b) &\Rightarrow (z_{e1} = b) \land (z_{e2} = h) &&[\mathrm{m}] \\
 &\mathbf{C_{pe}\ \text{determination}} \\
 \text{wd} &:\ \text{wind direction} \\
 d &:\ \text{distance } \parallel \text{ to wd} \quad [\text{unit}] \\
