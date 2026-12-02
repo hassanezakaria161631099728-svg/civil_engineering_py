@@ -21,6 +21,7 @@ h_p &:\ \text{hangar height at sides } (z) \quad [\text{m}] \\
 h &= h_p + 2 \quad [\text{m}]
 \end{aligned}
 ```
+
 ```math
 \begin{aligned}
 &\textbf{$z_e$ determination} \\
@@ -36,5 +37,9 @@ A, B, C &:\ \parallel \text{ to wd} \\
 D, E &:\ \perp \text{ to wd}
 \end{aligned}
 ```
+
+
+
+
 
 
