@@ -24,7 +24,7 @@ h &= h_p + 2 \quad [\text{m}]
 
 ```math
 \begin{aligned}
-z_e determination} \\
+z_e determination \\
 h_b &:\ z_e = h \quad [\text{unit}] \\
 b, 2h &:\ z_{e1} = b, \quad z_{e2} = h \quad [\text{unit}] \\[6pt]
 &\textbf{$C_{pe}$ determination} \\
