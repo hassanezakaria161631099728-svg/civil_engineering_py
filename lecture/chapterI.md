@@ -41,3 +41,13 @@ h_p : \text{hangar height at sides } (z) \quad [\text{m}]
 ```math
 h = h_p + 2 \quad [\text{m}]
 ```
+
+```math
+\begin{aligned}
+L &:\ \text{gable dimension on } x \quad [\text{m}] \\
+T &:\ \text{side dimension on } y \quad [\text{m}] \\
+h &:\ \text{hangar height at summit } (z) \quad [\text{m}] \\
+h_p &:\ \text{hangar height at sides } (z) \quad [\text{m}] \\
+h &= h_p + 2 \quad [\text{m}]
+\end{aligned}
+```
