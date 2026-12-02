@@ -16,29 +16,28 @@ u_k = \operatorname{sat}_{[-12.0\,\mathrm{V},\,12.0\,\mathrm{V}]}(K_p \cdot i_k)
 ```math
 u_k = sat[-12.0 V, +12.0 V](K_p * i_k)   [u_k: V, K_p: V/LSB, i_k: LSB]
 ```
+# Hangar Analysis
+
+## Chapter I: Wind Analysis
+
+Coordinate system: $(x, y, z)$ axes.
+
 ```math
-hangar analysis 
-
-chapter I wind analysis
-
-the hangar is on x,y,z axis system    
-
-L :gable dimension on x
-
-T :side dimension on y
-
-h :hangar height  on summit (z of course)
-
-h_p :hangar height  on sides (z of course)
-
-h = h_p + 2
+L : \text{gable dimension on } x \quad [\text{m}]
 ```
 
-hangar analysis 
-chapter I wind analysis
-the hangar is on x,y,z axis system    
-L :gable dimension on x
-T :side dimension on y
-h :hangar height  on summit (z of course)
-hp :hangar height  on sides (z of course)
-h = hp + 2
+```math
+T : \text{side dimension on } y \quad [\text{m}]
+```
+
+```math
+h : \text{hangar height at summit } (z) \quad [\text{m}]
+```
+
+```math
+h_p : \text{hangar height at sides } (z) \quad [\text{m}]
+```
+
+```math
+h = h_p + 2 \quad [\text{m}]
+```
