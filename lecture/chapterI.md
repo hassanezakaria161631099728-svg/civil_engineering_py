@@ -19,19 +19,19 @@ Coordinate system: $(x, y, z)$ axes.
 
 ```math
 \begin{aligned}
-L &:\ \text{gable dimension on } x \quad [\text{m}] \\
-T &:\ \text{side dimension on } y \quad [\text{m}] \\
-h &:\ \text{hangar height at summit } (z) \quad [\text{m}] \\
-h_p &:\ \text{hangar height at sides } (z) \quad [\text{m}] \\
-h &= h_p + 2 \quad [\text{m}] \\
-&\mathbf{z_e\ \text{determination}} \\
-(h \le b) &\Rightarrow (z_e = h) &&[\mathrm{m}] \\
-(b \le h \le 2b) &\Rightarrow (z_{e1} = b) \text{ and } (z_{e2} = h) &&[\mathrm{m}] \\
-&\mathbf{C_{pe}\ \text{determination}} \\
-\text{wd} &:\ \text{wind direction} \\
-d &:\ \text{distance } \parallel \text{ to wd} \quad [\text{unit}] \\
-b &:\ \text{distance } \perp \text{ to wd} \quad [\text{unit}] \\
-e &= \min(b, 2h) \quad [\text{unit}] \\
+L :\ \text{gable dimension on } x \quad [\text{m}] \\
+T :\ \text{side dimension on } y \quad [\text{m}] \\
+h :\ \text{hangar height at summit } (z) \quad [\text{m}] \\
+h_p :\ \text{hangar height at sides } (z) \quad [\text{m}] \\
+h = h_p + 2 \quad [\text{m}] \\
+\mathbf{z_e\ \text{determination}} \\
+(h \le b) \Rightarrow (z_e = h) &&[\mathrm{m}] \\
+(b \le h \le 2b) \Rightarrow (z_{e1} = b) \text{ and } (z_{e2} = h) &&[\mathrm{m}] \\
+\mathbf{C_{pe}\ \text{determination}} \\
+\text{wd} :\ \text{wind direction} \\
+d :\ \text{distance } \parallel \text{ to wd} \quad [\text{unit}] \\
+b :\ \text{distance } \perp \text{ to wd} \quad [\text{unit}] \\
+e = \min(b, 2h) \quad [\text{unit}] \\
 A, B, C, D, E : \text{lateral surfaces with individual } C_{pe} \quad [\text{dimensionless}] \\
 A, B, C : \parallel \text{ to wd} \\
 D, E :\ \perp \text{ to wd} \\
