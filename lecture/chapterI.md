@@ -12,6 +12,15 @@ u_k = sat[-12.0 V, +12.0 V](K_p * i_k)   [u_k: V, K_p: V/LSB, i_k: LSB]
 
 Coordinate system: $(x, y, z)$ axes.
 
+$L$: gable dimension on $x$ $\quad [\mathrm{m}]$
+
+$T$: side dimension on $y$ $\quad [\mathrm{m}]$
+
+$h$: hangar height at summit ($z$) $\quad [\mathrm{m}]$
+
+$h_p$: hangar height at sides ($z$) $\quad [\mathrm{m}]$
+
+$h = h_p + 2 \quad [\mathrm{m}]$
 
 ```math
 \begin{aligned}
