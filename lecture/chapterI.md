@@ -25,7 +25,7 @@ h :\ \text{hangar height at summit } (z) \quad [\text{m}] \\
 h_p :\ \text{hangar height at sides } (z) \quad [\text{m}] \\
 h = h_p + 2 \quad [\text{m}] \\
 \mathbf{z_e\ \text{determination}} \\
-(h \le b) \Rightarrow (z_e = h) &&[\mathrm{m}] \\
+(h \le b) \Rightarrow (z_e = h) \quad [\text{m}] \\
 (b \le h \le 2b) \Rightarrow (z_{e1} = b) \text{ and } (z_{e2} = h) &&[\mathrm{m}] \\
 \mathbf{C_{pe}\ \text{determination}} \\
 \text{wd} :\ \text{wind direction} \\
