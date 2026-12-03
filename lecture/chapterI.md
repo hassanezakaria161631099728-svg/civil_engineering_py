@@ -23,7 +23,7 @@ L &:\ \text{gable dimension on } x \quad [\text{m}] \\
 T &:\ \text{side dimension on } y \quad [\text{m}] \\
 h &:\ \text{hangar height at summit } (z) \quad [\text{m}] \\
 h_p &:\ \text{hangar height at sides } (z) \quad [\text{m}] \\
-h &= h_p + 2 \quad [\text{m}]
+h &= h_p + 2 \quad [\text{m}] \\
 &\mathbf{z_e\ \text{determination}} \\
 (h \le b) &\Rightarrow (z_e = h) &&[\mathrm{m}] \\
 (b \le h \le 2b) &\Rightarrow (z_{e1} = b) \text{ and } (z_{e2} = h) &&[\mathrm{m}] \\
