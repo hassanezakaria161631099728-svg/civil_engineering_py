@@ -32,9 +32,9 @@ h &= h_p + 2 \quad [\text{m}] \\
 d &:\ \text{distance } \parallel \text{ to wd} \quad [\text{unit}] \\
 b &:\ \text{distance } \perp \text{ to wd} \quad [\text{unit}] \\
 e &= \min(b, 2h) \quad [\text{unit}] \\
-A, B, C, D, E &: \text{lateral surfaces with individual } C_{pe} \quad [\text{dimensionless}] \\
-A, B, C &: \parallel \text{ to wd} \\
-D, E &:\ \perp \text{ to wd} \\
+A, B, C, D, E : \text{lateral surfaces with individual } C_{pe} \quad [\text{dimensionless}] \\
+A, B, C : \parallel \text{ to wd} \\
+D, E :\ \perp \text{ to wd} \\
 I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\mathrm{Pa}]
 \end{aligned}
 ```
