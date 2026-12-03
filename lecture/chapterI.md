@@ -31,22 +31,14 @@ b : distance $\perp$ wd $\quad [\mathrm{m}]$
 
 $e = min(b, 2h)$ $\quad [\mathrm{m}]$
 
-$A, B, C, D, E : \text{lateral surfaces with individual } C_{pe} \quad [\mathrm{dimensionless}]$
+$A, B, C, D, E  \text{lateral surfaces with individual } C_{pe} \quad [\mathrm{dimensionless}]$
 
-$A, B, C : \parallel \text{wd}$
+$A, B, C  \parallel \text{wd}$
 
-$D, E :\perp \text{wd}$
+$D, E \perp \text{wd}$
 
 $I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]$
 
-```math
-\begin{aligned}
-&A, B, C, D, E : \text{lateral surfaces with individual } C_{pe} \quad [\text{dimensionless}] \\
-&A, B, C : \parallel \text{ to wd} \\
-&D, E :\ \perp \text{ to wd} \\
-&I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]
-\end{aligned}
-```
 
 
 
