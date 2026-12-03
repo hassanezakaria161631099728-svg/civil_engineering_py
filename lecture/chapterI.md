@@ -22,6 +22,14 @@ $h_p$: hangar height at sides ($z$) $\quad [\mathrm{m}]$
 
 $h = h_p + 2 \quad [\mathrm{m}]$
 
+**$z_e$ determination**
+
+$(h \le b) \Rightarrow (z_e = h) \quad [\mathrm{m}]$
+
+$(b \le h \le 2b) \Rightarrow (z_{e1} = b) \text{ and } (z_{e2} = h) \quad [\mathrm{m}]$
+
+**$C_{pe}$ determination**
+
 ```math
 \begin{aligned}
 &L :\ \text{gable dimension on } x \quad [\text{m}] \\
