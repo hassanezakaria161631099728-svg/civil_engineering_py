@@ -5,7 +5,7 @@
 
 Coordinate system: $(x, y, z)$ axes.
 
-$L$: gable dimension on $x$ $\quad [\text{unit}]$
+$L$: gable dimension on $x$ $\quad [\mathrm{m}]$
 
 $T$: side dimension on $y$ $\quad [\mathrm{m}]$
 
@@ -25,9 +25,9 @@ $(b \le h \le 2b) \Rightarrow (z_{e1} = b) \text{ and } (z_{e2} = h) \quad [\mat
 
 wd : wind direction
 
-d : distance $ \parallel $ wd unit: m 
+d : distance $\parallel$ wd $\quad [\mathrm{m}]$ 
 
-b : distance $ \perp $ wd unit: m
+b : distance $\perp$ wd unit: m
 
 $e = min(b, 2h)$ unit: m
 
