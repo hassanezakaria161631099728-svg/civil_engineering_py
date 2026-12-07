@@ -69,11 +69,11 @@ $u$ : $q$ of temperature
 
 $wz$:wind zone
 
-$f=\{{375,435,500,575\}$
+$f = \{{375,435,500,575\}$
 
-$u={{270,313,360,415}}$
+$u = \{270,313,360,415\}$
 
-$z={I,II,III,IV}$
+$z = \{I,II,III,IV\}$
 
 $f,u,z$ are arrays matching together
 
