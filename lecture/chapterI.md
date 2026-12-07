@@ -81,7 +81,7 @@ z = \{I,II,III,IV\}
 
 $f,u,z$ are arrays matching together
 
-**$C_pi$ determination**  
+**$C_{pi}$ determination**  
 
 openings on all surfaces  $\parallel z \Rightarrow$  no dominant surface  
 
@@ -106,7 +106,7 @@ in a hangar there are two fronts and two sides
 
 $Up = \frac{OS_-}{OST}$
  
-$OS_-$ : sum of surface of openings where Cpe0 meaning surface of openings in zone A,B,C,E 
+$OS_-$ : sum of surface of openings where $C_{pe}<0$ meaning surface of openings in zone A,B,C,E 
 
 $wd \parallel y \Rightarrow  b = L \text{ and } d = T \Rightarrow OS-=2OSs+OSg$
 
