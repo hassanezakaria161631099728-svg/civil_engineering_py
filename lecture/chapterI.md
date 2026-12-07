@@ -108,9 +108,9 @@ $Up = \frac{OS_-}{OST}$
  
 $OS_-$ : sum of surface of openings where Cpe0 meaning surface of openings in zone A,B,C,E 
 
-$wd \parallel y \Rightarrow  b = L \land d = T \Rightarrow OS-=2OSs+OSg$
+$wd \parallel y \Rightarrow  b = L \text{ and } d = T \Rightarrow OS-=2OSs+OSg$
 
-$wd \parallel x \Rightarrow b = T  \land  d = L \Rightarrow OS-=OSs+2OSg$
+$wd \parallel x \Rightarrow b = T  \text{ and }  d = L \Rightarrow OS-=OSs+2OSg$
 
 $wd$ : wind zone
 
