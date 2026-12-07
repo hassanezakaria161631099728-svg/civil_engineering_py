@@ -39,9 +39,12 @@ $D, E \perp \text{wd}$
 
 $I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]$
 
-$e<d  dA=e/5;dB=4e/5;dC=d-e$
-e>d  dA=e/5;dB=d-e/5;dC=0
+$e<d  \Rightarrow dA=e/5;dB=4e/5;dC=d-e$
+
+$e>d  \Rightarrow dA=e/5;dB=d-e/5;dC=0$
+
 e>5d  dA=d;dB=0;dC=0
+
 SA=dA.hp;SB=dB.hp;SC=dC.hp;
 wd ∥ y  b=L and d=T SD=SE=hpL +L
 wd ∥ x  b=T and d=L SD=SE=hpT 
