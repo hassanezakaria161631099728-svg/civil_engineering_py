@@ -70,10 +70,11 @@ $f$ : $q$ of reference
 $u$ : $q$ of temperature
 
 $wz$:wind zone
+
 ```math
 \begin
-f = \{375,435,500,575\}\\
-u = \{270,313,360,415\}\\
+f = \{375,435,500,575\} \\
+u = \{270,313,360,415\} \\
 z = \{I,II,III,IV\}
 \end
 ```
