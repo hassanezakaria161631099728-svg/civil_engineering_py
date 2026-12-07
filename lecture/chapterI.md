@@ -49,11 +49,11 @@ $wd ∥ y \Rightarrow  b=L and d=T SD=SE=hpL +L$
 
 $wd ∥ x \Rightarrow  b=T and d=L SD=SE=hpT$ 
 
-$S \in {{D;A;B;C;E}} \quad [\mathrm{m}]$
+$S \in \{D;A;B;C;E}\} \quad [\mathrm{m}]$
 
-$d \in {{A;B;C}} \quad [\mathrm{m}]$
+$d \in \{{A;B;C}\} \quad [\mathrm{m}]$
 
-$\forall S \in  {{D;A;B;C;E}}$
+$\forall S \in  \{{D;A;B;C;E\}$
 
 $S < 1 \Rightarrow Cpe=Cpe1$
 
@@ -61,15 +61,15 @@ $1 \le S \le 10  \Rightarrow Cpe=Cpe1+(Cpe10-Cpe1)logS$
 
 $S > 10  \Rightarrow Cpe=Cpe10$
 
-$q \in  {f,u}$ 
+$q \in  \{f,u\}$ 
 
-$f$:$q$ of reference 
+$f$ : $q$ of reference 
 
-$u$:$q$ of temperature
+$u$ : $q$ of temperature
 
 $wz$:wind zone
 
-$f={{375,435,500,575}}$
+$f=\{{375,435,500,575\}$
 
 $u={{270,313,360,415}}$
 
