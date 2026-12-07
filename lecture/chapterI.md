@@ -81,7 +81,7 @@ z = \{I,II,III,IV\}
 
 $f,u,z$ are arrays matching together
 
-**$C_pi$ determination**  
+**$C_p_i$ determination**  
 
 openings on all surfaces  $\parallel z \Rightarrow$  no dominant surface  
 
@@ -89,20 +89,29 @@ now we look for openings surfaces
 
 **openings surfaces determination:**  
 
-oa:horizontal distance  
+$oa$ : horizontal distance  
 
-ob:vertical distance
+$ob$ : vertical distance
 
-OS=noaob
-n,oa,ob  door,window  front,side
-oa,ob are openings dimensions
-n:number of openings
+$OS=n*oa*ob$
+```math
+\{n,oa,ob\} \in \{door,window\} \in  \{front,side\}
+```
+
+$oa,ob$ are openings dimensions
+
+$n$ : number of openings
+
 in a hangar there are two fronts and two sides
-Up = OS- / OST
+
+$Up = \frac{OS_-}{OST}$
  
 OS-:sum of surface of openings where Cpe0 meaning surface of openings in zone A,B,C,E 
+
 wd ∥ y  b=L and d=T OS-=2OSs+OSg
+
 wd ∥ x  b=T and d=L OS-=OSs+2OSg
+
 wd :wind zone
 OSg: surface of openings in gable
 OSs: surface of openings in side
