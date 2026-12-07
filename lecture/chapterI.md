@@ -110,7 +110,7 @@ $OS_-$ : sum of surface of openings where Cpe0 meaning surface of openings in zo
 
 $wd \parallel y \Rightarrow  b=L and d=T \Rightarrow OS-=2OSs+OSg$
 
-$wd \parallel x  b=T and d=L \Rightarrow OS-=OSs+2OSg$
+$wd \parallel x \Rightarrow b=T and d=L \Rightarrow OS-=OSs+2OSg$
 
 $wd$ : wind zone
 
@@ -122,9 +122,9 @@ $OS_T$ : total surface of openings
 
 $OS_T=2(OSs+OSg)$
 
-$ \frac{h}{d}=0.25 \Rightarrow Cpi = 0.726-1.14up$
+$\frac{h}{d}=0.25 \Rightarrow Cpi = 0.726-1.14up$
 
-$ \frac{h}{d}=1 \Rightarrow Cpi = 0.802-1.371up$
+$\frac{h}{d}=1 \Rightarrow Cpi = 0.802-1.371up$
 
 $I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]$
 
