@@ -61,19 +61,22 @@ $1 \le S \le 10  \Rightarrow Cpe=Cpe1+(Cpe10-Cpe1)logS$
 
 $S > 10  \Rightarrow Cpe=Cpe10$
 
-$q \in  \{f,u\}$ 
+```math
+q \in  \{f,u\}
+```
 
 $f$ : $q$ of reference 
 
 $u$ : $q$ of temperature
 
 $wz$:wind zone
-
-$f = \{375,435,500,575\}$
-
-$u = \{270,313,360,415\}$
-
-$z = \{I,II,III,IV\}$
+```math
+\begin
+f = \{375,435,500,575\}\\
+u = \{270,313,360,415\}\\
+z = \{I,II,III,IV\}
+\end
+```
 
 $f,u,z$ are arrays matching together
 
@@ -106,6 +109,7 @@ h/d 1 Cpi = 0.802-1.371up
 
 $I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]$
 
-$V = \{1.0, 2.5, 4.0, 7.5\} \quad [\mathrm{V}]$
-
+```math
+V = \{1.0, 2.5, 4.0, 7.5\} \quad [\mathrm{V}]
+```
 
