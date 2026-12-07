@@ -55,25 +55,34 @@ $d \in {A;B;C} \quad [\mathrm{m}]$
 
 $\forall S \in  {D;A;B;C;E}$
 
-$S \le 1 \Rightarrow Cpe=Cpe1$
+$S < 1 \Rightarrow Cpe=Cpe1$
 
 $1 \le S \le 10  \Rightarrow Cpe=Cpe1+(Cpe10-Cpe1)logS$
 
-$S \ge 10  \Rightarrow Cpe=Cpe10$
+$S > 10  \Rightarrow Cpe=Cpe10$
 
-q  f,u 
+$q \in  {f,u}$ 
 
-f:q of reference 
-u:q of temperature
-z:wind zone
-f375,435,500,575
-u270,313,360,415
-zI,II,III,IV
-f,u,z are arrays matching together
+$f$:$q$ of reference 
 
-Cpi determination  
+$u$:$q$ of temperature
+
+$wz$:wind zone
+
+$f={375,435,500,575}$
+
+$u={270,313,360,415}$
+
+$z={I,II,III,IV}$
+
+$f,u,z$ are arrays matching together
+
+**$C_pi$ determination**  
+
 openings on all surfaces  ∥ z no dominant surface  
+
 now we look for openings surfaces  
+
 openings surfaces determination:  
 oa:horizontal distance  
 ob:vertical distance
