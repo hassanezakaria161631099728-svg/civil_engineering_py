@@ -39,6 +39,50 @@ $D, E \perp \text{wd}$
 
 $I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]$
 
+$e<d  dA=e/5;dB=4e/5;dC=d-e$
+e>d  dA=e/5;dB=d-e/5;dC=0
+e>5d  dA=d;dB=0;dC=0
+SA=dA.hp;SB=dB.hp;SC=dC.hp;
+wd ∥ y  b=L and d=T SD=SE=hpL +L
+wd ∥ x  b=T and d=L SD=SE=hpT 
+S{D;A;B;C;E} unit:m**2 
+d{A;B;C} unit:m
+ S  {D;A;B;C;E}
+S1  Cpe=Cpe1
+1<S<10  Cpe=Cpe1+(Cpe10-Cpe1)logS
+S10  Cpe=Cpe10
+q  f,u 
+f:q of reference 
+u:q of temperature
+z:wind zone
+f375,435,500,575
+u270,313,360,415
+zI,II,III,IV
+f,u,z are arrays matching together
+
+Cpi determination  
+openings on all surfaces  ∥ z no dominant surface  
+now we look for openings surfaces  
+openings surfaces determination:  
+oa:horizontal distance  
+ob:vertical distance
+OS=noaob
+n,oa,ob  door,window  front,side
+oa,ob are openings dimensions
+n:number of openings
+in a hangar there are two fronts and two sides
+Up = OS- / OST
+ 
+OS-:sum of surface of openings where Cpe0 meaning surface of openings in zone A,B,C,E 
+wd ∥ y  b=L and d=T OS-=2OSs+OSg
+wd ∥ x  b=T and d=L OS-=OSs+2OSg
+wd :wind zone
+OSg: surface of openings in gable
+OSs: surface of openings in side
+OST:total surface of openings
+OST=2(OSs+OSg)
+h/d 0.25 Cpi = 0.726-1.14up
+h/d 1 Cpi = 0.802-1.371up
 
 
 
