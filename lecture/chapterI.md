@@ -93,7 +93,7 @@ $oa$ : horizontal distance
 
 $ob$ : vertical distance
 
-$OS=n*oa*ob$
+$OS = n * oa *ob$
 ```math
 \{n,oa,ob\} \in \{door,window\} \in  \{front,side\}
 ```
@@ -106,19 +106,25 @@ in a hangar there are two fronts and two sides
 
 $Up = \frac{OS_-}{OST}$
  
-OS-:sum of surface of openings where Cpe0 meaning surface of openings in zone A,B,C,E 
+$OS_-$ : sum of surface of openings where Cpe0 meaning surface of openings in zone A,B,C,E 
 
-wd ∥ y  b=L and d=T OS-=2OSs+OSg
+$wd \parallel y \Rightarrow  b=L and d=T \Rightarrow OS-=2OSs+OSg$
 
-wd ∥ x  b=T and d=L OS-=OSs+2OSg
+$wd \parallel x  b=T and d=L \Rightarrow OS-=OSs+2OSg$
 
-wd :wind zone
-OSg: surface of openings in gable
-OSs: surface of openings in side
-OST:total surface of openings
-OST=2(OSs+OSg)
-h/d 0.25 Cpi = 0.726-1.14up
-h/d 1 Cpi = 0.802-1.371up
+$wd$ : wind zone
+
+$OS_g$ : surface of openings in gable
+
+$OS_s$ : surface of openings in side
+
+$OS_T$ : total surface of openings
+
+$OS_T=2(OSs+OSg)$
+
+$ \frac{h}{d}=0.25 \Rightarrow Cpi = 0.726-1.14up$
+
+$ \frac{h}{d}=1 \Rightarrow Cpi = 0.802-1.371up$
 
 $I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]$
 
