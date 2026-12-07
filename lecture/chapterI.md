@@ -69,7 +69,7 @@ $f$ : $q$ of reference
 
 $u$ : $q$ of temperature
 
-$wz$:wind zone
+$wz$ : wind zone
 
 ```math
 \begin{aligned}
@@ -83,13 +83,16 @@ $f,u,z$ are arrays matching together
 
 **$C_pi$ determination**  
 
-openings on all surfaces  ∥ z no dominant surface  
+openings on all surfaces  $\parallel z \Rightarrow$  no dominant surface  
 
 now we look for openings surfaces  
 
-openings surfaces determination:  
+**openings surfaces determination:**  
+
 oa:horizontal distance  
+
 ob:vertical distance
+
 OS=noaob
 n,oa,ob  door,window  front,side
 oa,ob are openings dimensions
