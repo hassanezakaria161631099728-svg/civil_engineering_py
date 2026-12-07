@@ -31,7 +31,9 @@ b : distance $\perp$ wd $\quad [\mathrm{m}]$
 
 $e = min(b, 2h)$ $\quad [\mathrm{m}]$
 
-$\{A, B, C, D, E\}  \text{lateral surfaces with individual } C_{pe} \quad [\mathrm{dimensionless}]$
+```math
+\{A, B, C, D, E\}  \text{ lateral surfaces with individual } C_{pe} \quad [\mathrm{dimensionless}]
+```
 
 $A, B, C  \parallel \text{wd}$
 
