@@ -49,11 +49,11 @@ $wd ∥ y \Rightarrow  b=L and d=T SD=SE=hpL +L$
 
 $wd ∥ x \Rightarrow  b=T and d=L SD=SE=hpT$ 
 
-$S \in \{D;A;B;C;E}\} \quad [\mathrm{m}]$
+$S \in \{D;A;B;C;E\} \quad [\mathrm{m}]$
 
-$d \in \{{A;B;C}\} \quad [\mathrm{m}]$
+$d \in \{{A;B;C\} \quad [\mathrm{m}]$
 
-$\forall S \in  \{{D;A;B;C;E\}$
+$\forall S \in  \{D;A;B;C;E\}$
 
 $S < 1 \Rightarrow Cpe=Cpe1$
 
