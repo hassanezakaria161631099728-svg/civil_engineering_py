@@ -106,7 +106,7 @@ in a hangar there are two fronts and two sides
 
 $Up = \frac{OS_-}{OST}$
  
-$OS_-$ : sum of surface of openings where $C_{pe}<0$ meaning surface of openings in zone A,B,C,E 
+$OS_-$ : sum of surface of openings where $C_{pe}<0$ meaning surface of openings in zones A,B,C,E 
 
 $wd \parallel y \Rightarrow  b = L \text{ and } d = T \Rightarrow OS-=2OSs+OSg$
 
