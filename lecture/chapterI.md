@@ -61,7 +61,7 @@ $1 \le S \le 10  \Rightarrow Cpe=Cpe1+(Cpe10-Cpe1)logS$
 
 $S > 10  \Rightarrow Cpe=Cpe10$
 
-$q \in  \{f,u\}$ 
+$q \in  \left\{f,u\\right\}$ 
 
 $f$ : $q$ of reference 
 
