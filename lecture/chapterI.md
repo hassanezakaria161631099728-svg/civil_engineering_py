@@ -81,7 +81,7 @@ z = \{I,II,III,IV\}
 
 $f,u,z$ are arrays matching together
 
-**$C_p_i$ determination**  
+**$C_pi$ determination**  
 
 openings on all surfaces  $\parallel z \Rightarrow$  no dominant surface  
 
