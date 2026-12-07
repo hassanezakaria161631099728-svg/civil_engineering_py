@@ -49,17 +49,17 @@ $wd ∥ y \Rightarrow  b=L and d=T SD=SE=hpL +L$
 
 $wd ∥ x \Rightarrow  b=T and d=L SD=SE=hpT$ 
 
-$S \in {D;A;B;C;E} \quad [\mathrm{m}$
+$S \in {D;A;B;C;E} \quad [\mathrm{m}]$
 
-$d \in {A;B;C} \quad [\mathrm{m}$
+$d \in {A;B;C} \quad [\mathrm{m}]$
 
-$S  {D;A;B;C;E}$
+$ \forall S \in  {D;A;B;C;E}$
 
-S1  Cpe=Cpe1
+$ S \le 1 \Rightarrow Cpe=Cpe1$
 
-1<S<10  Cpe=Cpe1+(Cpe10-Cpe1)logS
+$ 1 \le S \le 10  \Rightarrow Cpe=Cpe1+(Cpe10-Cpe1)logS$
 
-S10  Cpe=Cpe10
+$ S \ge 10  \Rightarrow Cpe=Cpe10$
 
 q  f,u 
 
