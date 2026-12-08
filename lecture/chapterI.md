@@ -48,8 +48,7 @@ $SA=dA.hp;SB=dB.hp;SC=dC.hp$
 $wd ∥ y \Rightarrow  b=L and d=T SD=SE=hpL +L$
 
 $wd ∥ x \Rightarrow  b=T and d=L SD=SE=hpT$ 
-math
-```
+```math
 \begin{aligned}
 S \in \{D,A,B,C,E\} \quad [\mathrm{m}] \\
 d \in \{A,B,C\} \quad [\mathrm{m}] \\
