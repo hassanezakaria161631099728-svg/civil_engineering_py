@@ -30,15 +30,13 @@ d : distance $\parallel$ wd $\quad [\mathrm{m}]$
 b : distance $\perp$ wd $\quad [\mathrm{m}]$
 
 $e = min(b, 2h)$ $\quad [\mathrm{m}]$
-
 ```math
-\{A, B, C, D, E\}  \text{ lateral surfaces with individual } C_{pe} \quad [\mathrm{dimensionless}]
+\begin{aligned}
+\{A, B, C, D, E\}  \text{ lateral surfaces with individual } C_{pe} \quad [\mathrm{dimensionless}] \\
+\{A, B, C\}  \parallel \text{wd} \\
+\{D, E\} \perp \text{wd}
+\end{aligned}
 ```
-
-$A, B, C  \parallel \text{wd}$
-
-$D, E \perp \text{wd}$
-
 $e<d  \Rightarrow dA=e/5;dB=4e/5;dC=d-e$
 
 $e>d  \Rightarrow dA=e/5;dB=d-e/5;dC=0$
@@ -50,13 +48,14 @@ $SA=dA.hp;SB=dB.hp;SC=dC.hp$
 $wd ∥ y \Rightarrow  b=L and d=T SD=SE=hpL +L$
 
 $wd ∥ x \Rightarrow  b=T and d=L SD=SE=hpT$ 
-
-$S \in \{D,A,B,C,E\} \quad [\mathrm{m}]$
-
-$d \in \{A,B,C\} \quad [\mathrm{m}]$
-
-$\forall S \in  \{D,A,B,C,E\}$
-
+math
+```
+\begin{aligned}
+S \in \{D,A,B,C,E\} \quad [\mathrm{m}] \\
+d \in \{A,B,C\} \quad [\mathrm{m}] \\
+\forall S \in  \{D,A,B,C,E\}
+\end{aligned}
+```
 $S < 1 \Rightarrow Cpe=Cpe1$
 
 $1 \le S \le 10  \Rightarrow Cpe=Cpe1+(Cpe10-Cpe1)logS$
