@@ -45,9 +45,9 @@ $e>5d \Rightarrow dA=d;dB=0;dC=0$
 
 $SA=dA.hp;SB=dB.hp;SC=dC.hp$
 
-$wd ∥ y \Rightarrow  b=L and d=T SD=SE=hpL +L$
+$wd ∥ y \Rightarrow  b=L \text{ and } d=T SD=SE=hpL +L$
 
-$wd ∥ x \Rightarrow  b=T and d=L SD=SE=hpT$ 
+$wd ∥ x \Rightarrow  b=T \text{ and } d=L SD=SE=hpT$ 
 ```math
 \begin{aligned}
 S \in \{D,A,B,C,E\} \quad [\mathrm{m}] \\
