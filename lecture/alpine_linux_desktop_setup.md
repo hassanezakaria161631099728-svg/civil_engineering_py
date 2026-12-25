@@ -65,6 +65,14 @@ cat /root/.xinitrc
 
 *the output needs to match the two last lines*
 
+*installing azerty keyboard as the default keyboard is quarty*
+
+apk add setxkbmap
+
+setxkbmap fr
+
+printf 'setxkbmap fr &\nxinput set-prop "SynPS/2 Synaptics TouchPad" "libinput Tapping Enabled" 1\nexec startlxqt\n' > /root/.xinitrc
+
 
 
 
