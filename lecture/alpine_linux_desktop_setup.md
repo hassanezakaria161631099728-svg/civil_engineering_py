@@ -33,6 +33,39 @@ echo "exec startlxqt" > ~/.xinitrc
 
 startx
 
+**enable light click commands**
+
+grep -i -E "touchpad|synaptics|alps|elan|psmouse" /var/log/Xorg.0.log
+
+apk add evtest
+
+evtest
+
+apk add libinput-tools xinput
+
+xinput list
+
+xinput list-props <ID>
+
+*Install xinput and libinput-tools:*
+
+apk add xinput libinput-tools
+
+xinput list
+
+*Enable Tap-to-Click (replace <ID> with your touchpad's number (for example id = 10)):*
+
+xinput set-prop <ID> "libinput Tapping Enabled" 1
+
+printf 'xinput set-prop <ID> "libinput Tapping Enabled" 1\nexec startlxqt\n' > /root/.xinitrc
+
+*verification run:*
+
+cat /root/.xinitrc
+
+*the output needs to match the two last lines*
+
+
 
 
 
