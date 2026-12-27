@@ -17,17 +17,17 @@ $h = h_p + 2 \quad [\mathrm{m}]$
 
 **$z_e$ determination**
 
-$(h \le b) \Rightarrow (z_e = h) \quad [\mathrm{m}]$
+$h \le b \Rightarrow z_e = h \quad [\mathrm{m}]$
 
-$(b \le h \le 2b) \Rightarrow (z_{e1} = b) \text{ and } (z_{e2} = h) \quad [\mathrm{m}]$
+$b \le h \le 2b \Rightarrow z_{e1} = b \text{ and } (z_{e2} = h) \quad [\mathrm{m}]$
 
 **dynamic pressure determination**
 
-$q_{p}(z_{e})$: dynamic pressure
+$q_{p}(z_{e})$: dynamic pressure $\quad [\mathrm{N/m2}]$
 
-$q_{p}(z_{e}) = q_{ref} * C_{e}(z_{e}) $
+$q_{p}(z_{e}) = q_{ref} * C_{e}(z_{e})  \quad [\mathrm{N/m2}]$
 
-$C_{e}(z_{e}) = C_{t}(z_{e}) * C_{r}(z_{e}) * (1+7*I_{v}(z_{e}))$
+$C_{e}(z_{e}) = C_{t}(z_{e}) * C_{r}(z_{e}) * (1+7*I_{v}(z_{e})) \quad [\mathrm{dimensionless}]$
 
 $z_{min} \le z \le 200 \quad [\mathrm{m}] \Rightarrow (C_{r}(z) = K_{T} * ln(\frac{z}{z_{0}}))  \quad [\mathrm{dimensionless}]$
 
