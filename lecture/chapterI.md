@@ -15,6 +15,12 @@ $h_p$: hangar height at sides ($z$) $\quad [\mathrm{m}]$
 
 $h = h_p + 2 \quad [\mathrm{m}]$
 
+$wd$: wind direction
+
+$wd = 1 \Rightarrow wd ∥ y \Rightarrow  b=L \text{ and } d=T$ 
+
+$wd = 2 \Rightarrow wd ∥ x \Rightarrow  b=T \text{ and } d=L$  
+
 **$z_e$ determination**
 
 $h \le b \Rightarrow z_e = h \quad [\mathrm{m}]$
