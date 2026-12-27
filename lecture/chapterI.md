@@ -37,7 +37,7 @@ $C_{e}(z_{e}) = C_{t}(z_{e})^2 * C_{r}(z_{e})^2 * (1+7*I_{v}(z_{e})) \quad [\mat
 
 $z_{min} \le z \le 200 \quad [\mathrm{m}] \Rightarrow (C_{r}(z) = K_{T} * ln(\frac{z}{z_{0}}))  \quad [\mathrm{dimensionless}]$
 
-$z \le z_{min} \Rightarrow (C_{r}(z) = K_{T} * ln(\frac{z}{z_{0}}))  \quad [\mathrm{dimensionless}]$
+$z \le z_{min} \Rightarrow (C_{r}(z) = K_{T} * ln(\frac{z_{min}}{z_{0}}))  \quad [\mathrm{dimensionless}]$
 
 $z_{min} \le z \Rightarrow (I_{v}(z) = \frac{1}{C_{t}(z) * ln(\frac{z}{z_{0}})})  \quad [\mathrm{dimensionless}]$
 
