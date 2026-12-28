@@ -41,12 +41,6 @@ apk add evtest
 
 evtest
 
-apk add libinput-tools xinput
-
-xinput list
-
-xinput list-props <ID>
-
 *Install xinput and libinput-tools:*
 
 apk add xinput libinput-tools
