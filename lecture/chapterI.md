@@ -150,4 +150,8 @@ $\frac{h}{d}=1 \Rightarrow Cpi = 0.802-1.371up$
 
 $I = \{0,\dots,M-1\},\; J = \{0,\dots,N-1\}:\quad P_{i,j} = C_{pe,j} \cdot q_i \cdot \mathbf{1}_{d_i \le e} \quad [\text{Pa}]$
 
+```math
+q = \frac{1}{2} \rho v^2 \quad [\text{units: } \rho\text{ in }\mathrm{kg/m^3},\; v\text{ in }\mathrm{m/s}]
+```
+
 
